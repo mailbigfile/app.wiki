@@ -2,8 +2,6 @@ This is a changelog, so you can see the progress of the app.
 
 If you wish to report an issue, please use the [issue tracker](https://github.com/mailbigfile/app/issues).
 
-If you wish to see all planned changes for future releases of the app, please see the [future releases](sefsef) wiki page.
-
 # 2.1.1
 > * Fixed token authentication failure for Pro Accounts.
 > * Fixed timeouts on slow connections for both Pro and Business.
